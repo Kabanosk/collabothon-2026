@@ -4,12 +4,10 @@
 
 A small business keeps its money data in five places: the bank, the invoicing system, the national e-invoice register (KSeF), Slack and employees' laptops. Nobody's job is to join them up. Scout is one agent that reads all five and does four things:
 
-| | |
-|---|---|
-| **Finds** | the missing invoice, wherever it is hiding |
-| **Flags** | cost spikes that orders do not explain |
-| **Asks** | the owner before anything that matters |
-| **Guards** | every message, tool result and reply |
+- **Finds** the missing invoice, wherever it is hiding
+- **Flags** cost spikes that orders do not explain
+- **Asks** the owner before anything that matters
+- **Guards** every message, tool result and reply
 
 It runs on an open-weights model (IBM Granite 4.0 H Tiny on vLLM) on Red Hat OpenShift AI, so company data stays on the cluster.
 
@@ -90,14 +88,12 @@ Simulated or partial: the bank is a mock API and no money moves, KSeF runs on th
 
 ## Tech stack
 
-| | |
-|---|---|
-| Frontend | TypeScript, Next.js, React, Tailwind CSS, Radix UI / shadcn/ui, Recharts, Lucide |
-| Backend | Python 3.12, FastAPI, Pydantic, LangGraph, MCP, PostgreSQL 16 |
-| AI | IBM Granite 4.0 H Tiny, vLLM (OpenAI-compatible API), NeMo Guardrails |
-| Forecasting / MLOps | XGBoost, SHAP, scikit-learn, pandas, Optuna, MLflow, Jupyter |
-| Integrations | Slack (Bolt, Socket Mode), Google OAuth and Gmail, KSeF 2.0 test environment, bank API mock |
-| Platform | Red Hat OpenShift AI, KServe, Kubernetes, Docker / Podman, GitHub Actions |
+- **Frontend:** TypeScript, Next.js, React, Tailwind CSS, Radix UI / shadcn/ui, Recharts, Lucide
+- **Backend:** Python 3.12, FastAPI, Pydantic, LangGraph, MCP, PostgreSQL 16
+- **AI:** IBM Granite 4.0 H Tiny, vLLM (OpenAI-compatible API), NeMo Guardrails
+- **Forecasting / MLOps:** XGBoost, SHAP, scikit-learn, pandas, Optuna, MLflow, Jupyter
+- **Integrations:** Slack (Bolt, Socket Mode), Google OAuth and Gmail, KSeF 2.0 test environment, bank API mock
+- **Platform:** Red Hat OpenShift AI, KServe, Kubernetes, Docker / Podman, GitHub Actions
 
 ## Repository
 
